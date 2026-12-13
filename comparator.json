@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Formal757",
+  "theorem_names": [
+    "PA757.six_elevenths_le_sSup",
+    "PA757.six_elevenths_admissible",
+    "PA757.sidon_nonempty",
+    "PA757.sparse_inequality"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

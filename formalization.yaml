@@ -1,0 +1,172 @@
+version: "v0.4"
+project:
+  name: "Erdős problem #757 — a six-elevenths lower bound for Sidon subsets of (4,5)-sets"
+  description: >-
+    Suppose every four points of a finite set of real numbers determine at least
+    five distinct positive distances. We prove that the set contains a Sidon subset
+    of size at least 6/11 of its size. For a nonempty set of N points the guarantee
+    improves to the ceiling of (6N + 4)/11. A Sidon set has distinct unordered
+    pair sums, with doubles allowed. The main step proves Turcotte's I11 inequality
+    11τ ≤ 3n + 2m for every finite linear F7-free triple system in which any k ≥ 2
+    vertices span at most k − 2 edges. Here τ is the minimum cover size, n counts
+    nonisolated vertices and m counts edges. Applying this to three-term
+    progressions gives the arithmetic result. The exact optimal density remains open here.
+  authors: ["Andre N."]
+  responsible_maintainers: ["Andre N."]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.CO", "math.NT"]
+  msc2020: ["11B13", "05C65", "05D15"]
+sources:
+  - title: "A six-elevenths bound for Sidon subsets of (4,5)-sets"
+    authors: ["Pan Arabica Systems"]
+    type: "paper"
+    location: "https://erdosproblemaday.com/submission/zhd7uf"
+    relationship: "formalizes"
+    note: >-
+      Companion manuscript, Theorem 1 and Corollary 2. The link is the project review
+      of the original submission. The 13 December 2026 revision 3 updates attribution
+      and parallel work. The corresponding Lean sources are unchanged.
+  - title: "Erdős problem #757"
+    type: "web discussion"
+    id: "https://www.erdosproblems.com/757"
+    relationship: "background"
+    note: "The lower bound answers part of the extremal question."
+  - title: "Conjecture I11"
+    authors: ["Henry Turcotte"]
+    type: "other"
+    id: "https://github.com/hturcotte1/Erdos-757/blob/main/kb/notes/i11_conjecture.md"
+    relationship: "background"
+    note: >-
+      Proposed the target for progression systems on 17 October 2026.
+      The project investigated the broader sparse class computationally.
+  - title: "Erdős 757 ledger, Conjecture B"
+    authors: ["Open Problems Lab"]
+    type: "other"
+    id: "https://github.com/kyleglsn22-spec/open-problems-lab/blob/5a622e36/ledger/erdos-757.md"
+    relationship: "background"
+    note: "Parallel formulation and bounded checks. See claims 757-13 and 757-14."
+  - title: "Largest Sidon subsets in weak Sidon sets"
+    authors: ["J. Ma", "Q. Tang"]
+    type: "paper"
+    id: "https://arxiv.org/abs/2602.23282"
+    relationship: "adapts"
+    note: "The progression hypergraph reduction, especially sections 2 and 5."
+  - title: "Sidon subsets of (4,5)-sets — the constant is at least 8/15"
+    authors: ["Amin Ouahchi"]
+    type: "paper"
+    id: "https://github.com/aminouahchiao-lab/erdos-757-8-15-Proposed-Improved-Bound/blob/main/paper.tex"
+    relationship: "adapts"
+    note: "Deletion estimates, prescriptions in minimum covers and the two-edge construction."
+  - title: "Erdős 757 — formal problem statement"
+    authors: ["The Formal Conjectures Authors"]
+    type: "other"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/f606af160664c5a10952e9a957b100a1cd45bbeb/FormalConjectures/ErdosProblems/757.lean"
+    relationship: "background"
+    license: "Apache-2.0"
+    note: "The problem definitions come via Ouahchi, including IsSidon from FormalConjecturesForMathlib/Combinatorics/Basic.lean."
+  - title: "A parallel I11 argument for Erdős 757"
+    type: "other"
+    id: "https://github.com/1337isnot1337/solved-conjectures/blob/3c65793208262e7458b714107e8a3adf0dbf9441/research/erdos-757-stability/THIRTY-THREE.md"
+    relationship: "other"
+    note: >-
+      The project curated by Cinna Davis and GPT Astra posted a separate argument
+      with finite checks on 12 December 2026. Neither its argument nor those finite
+      computations enter this proof. No exclusive priority is claimed.
+  - title: "A proposed 29/53 bound for Erdős 757"
+    type: "other"
+    id: "https://github.com/1337isnot1337/solved-conjectures/blob/8eb7d364feb926bfbc95b85fd6283e6a57c887d5/research/erdos-757-stability/FIFTY-THREE.md"
+    relationship: "background"
+    note: "The same project reports a stronger candidate in this draft. It is outside this formalization."
+  - title: "A 7/13 lower bound for Erdős 757"
+    authors: ["R. Iqbal"]
+    type: "web discussion"
+    id: "https://github.com/teorth/optimizationproblems/pull/706"
+    relationship: "background"
+    note: "Earlier lower bound. No earlier numerical lower bound is a premise here."
+  - title: "A five-ninths upper construction"
+    type: "other"
+    id: "https://www.erdosproblemaday.com/day/757-reader-five-ninths-refereed"
+    relationship: "background"
+    note: "Anonymous reader's upper bound, outside the scope of the proof."
+related_formalizations:
+  - id: "https://github.com/aminouahchiao-lab/erdos757-eight-fifteenths/tree/c7e4f6785ac09c1636f9aaa63546f5990e16d8a7"
+    relationship: "builds-on"
+    note: "Amin Ouahchi's Solution.lean is included verbatim. We reuse the definitions, structural lemmas and progression reduction."
+  - id: "https://github.com/kyleglsn22-spec/Erdos757-palomar/tree/0e256b516bda5c2f4c2b18f5b81cbc39dfc8e7c8"
+    relationship: "builds-on"
+    note: "Christopher Gilson and Open Problems Lab supplied progression lemmas and hypergraph definitions inherited via Ouahchi."
+  - id: "https://github.com/google-deepmind/formal-conjectures/tree/f606af160664c5a10952e9a957b100a1cd45bbeb"
+    relationship: "adapts"
+    note: "The arithmetic statement uses the Formal Conjectures predicates in the namespace inherited from the upstream proof."
+status:
+  scope: >-
+    Complete proofs of the lower bound, admissibility, the nonempty finite estimate
+    and I11 on the sparse class. Edge families are finite with labels in an infinite
+    type with decidable equality. Any finite system can be labelled by natural numbers.
+    No upper bound, equality or optimality is claimed. Four deliberate holes belong
+    only to the independent Challenge module and are excluded from the counts.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.3 Astra"]
+      framework: "Codex persistent research session"
+      tool_setup: "AI-generated mathematics and Lean development with local Lean, Mathlib, computational tests and replay checks."
+      prompting_notes: "The director supplied a brief, a degree reduction and test cases, and requested proof and independent checks."
+    - method: "agent"
+      models: ["ChatGPT"]
+      framework: "Codex"
+      tool_setup: "Prepared the separate challenge, Comparator configuration, documentation and metadata from the existing proof."
+      prompting_notes: "Prepare a registration candidate restricted to the six-elevenths result."
+  spend_usd: "subscription-based"
+  notes: >-
+    Andre N. directed the research. Pan Arabica Systems credits its AI research
+    assistant as Ada Folio. Codex developed the mathematical argument and wrote
+    the new Lean proof. See the upstream metadata for the history of Solution.lean.
+fidelity:
+  divergences: >-
+    The manuscript counts nonisolated vertices. Lean counts the union of the edges
+    and assumes an infinite ambient label type. The five-distance condition uses
+    both signs of each positive difference and zero. The finite target is the
+    nonempty consequence of the component and isolate formula, which also appears
+    in Formal757 as PA757.sidon_bound. The upper construction and unrelated
+    finite examples are outside the four comparison targets.
+review:
+  status: "agent-reviewed"
+  reviewers: ["Claude, Erdős Problem a Day (AI)"]
+  notes: >-
+    Submission ZHD7UF received an independent AI-led rebuild and kernel check of
+    the original development. The reviewer checked the statement against Formal
+    Conjectures and examined the reduction, relying on Lean for the hardest case.
+    The later registry packaging is separate. No human peer review is claimed.
+alignment:
+  namespace: "PA757"
+  statements:
+    - source: "Section 1, lower bound for Erdős 757"
+      lean: "PA757.six_elevenths_le_sSup"
+      module: "Formal757"
+      status: "proved"
+      note: "The admissible densities have supremum at least 6/11."
+    - source: "Section 1, universal density consequence"
+      lean: "PA757.six_elevenths_admissible"
+      module: "Formal757"
+      status: "proved"
+      note: "Six elevenths itself works, including on the empty set."
+    - source: "Corollary 2, nonempty case"
+      lean: "PA757.sidon_nonempty"
+      module: "Formal757"
+      status: "proved"
+      note: "For nonempty input the component and isolate terms contribute at least four."
+    - source: "Theorem 1, Turcotte's I11"
+      lean: "PA757.sparse_inequality"
+      module: "Formal757"
+      status: "proved"
+      note: "All finite linear F7-free sparse triple systems with nonisolated vertex count."
+acknowledgements: >-
+  We thank the Lean and Mathlib communities, the Formal Conjectures authors,
+  Henry Turcotte, Open Problems Lab, Christopher Gilson and Amin Ouahchi.
+  We acknowledge parallel work in the project curated by Cinna Davis and GPT Astra
+  and the AI-led verification by Erdős Problem a Day.

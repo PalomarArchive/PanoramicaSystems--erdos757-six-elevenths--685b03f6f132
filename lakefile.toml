@@ -1,0 +1,403 @@
+name = "pan_arabica_757"
+defaultTargets = ["Challenge", "Formal757"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.37.0-rc2"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "CutModels"
+
+[[lean_lib]]
+name = "SparseReduction"
+
+[[lean_lib]]
+name = "AnchorAPI"
+
+[[lean_lib]]
+name = "AnchorSums"
+
+[[lean_lib]]
+name = "Hall"
+
+[[lean_lib]]
+name = "HallReserve"
+
+[[lean_lib]]
+name = "Demands"
+
+[[lean_lib]]
+name = "Marking"
+
+[[lean_lib]]
+name = "Removal"
+
+[[lean_lib]]
+name = "LowAPI"
+
+[[lean_lib]]
+name = "FreshEdge"
+
+[[lean_lib]]
+name = "TwoEdge"
+
+[[lean_lib]]
+name = "LinkDemands"
+
+[[lean_lib]]
+name = "PieceCaps"
+
+[[lean_lib]]
+name = "Capacity"
+
+[[lean_lib]]
+name = "CapacitySplit"
+
+[[lean_lib]]
+name = "CutParts"
+
+[[lean_lib]]
+name = "CutMarks"
+
+[[lean_lib]]
+name = "SplitJoin"
+
+[[lean_lib]]
+name = "Inactive"
+
+[[lean_lib]]
+name = "Splitting"
+
+[[lean_lib]]
+name = "CapacityBridge"
+
+[[lean_lib]]
+name = "Deletion"
+
+[[lean_lib]]
+name = "LeafFacts"
+
+[[lean_lib]]
+name = "MarkedComponents"
+
+[[lean_lib]]
+name = "LowPred"
+
+[[lean_lib]]
+name = "CrossAPI"
+
+[[lean_lib]]
+name = "CrossAux"
+
+[[lean_lib]]
+name = "CrossOrder"
+
+[[lean_lib]]
+name = "LinkObstruction"
+
+[[lean_lib]]
+name = "LinkLift"
+
+[[lean_lib]]
+name = "Crossed"
+
+[[lean_lib]]
+name = "LowCorners"
+
+[[lean_lib]]
+name = "Rank"
+
+[[lean_lib]]
+name = "JoinOccupancy"
+
+[[lean_lib]]
+name = "InheritRank"
+
+[[lean_lib]]
+name = "InheritHome"
+
+[[lean_lib]]
+name = "Inheritance"
+
+[[lean_lib]]
+name = "LowSquare"
+
+[[lean_lib]]
+name = "LowCubic"
+
+[[lean_lib]]
+name = "Low"
+
+[[lean_lib]]
+name = "Expensive"
+
+[[lean_lib]]
+name = "ColdCore"
+
+[[lean_lib]]
+name = "CornerCut"
+
+[[lean_lib]]
+name = "ColdDrop"
+
+[[lean_lib]]
+name = "ProperHall"
+
+[[lean_lib]]
+name = "ColdOne"
+
+[[lean_lib]]
+name = "AnchorHome"
+
+[[lean_lib]]
+name = "ColdSides"
+
+[[lean_lib]]
+name = "ColdInternal"
+
+[[lean_lib]]
+name = "ColdCross"
+
+[[lean_lib]]
+name = "ColdF7"
+
+[[lean_lib]]
+name = "ColdSpokes"
+
+[[lean_lib]]
+name = "ColdLeaves"
+
+[[lean_lib]]
+name = "ColdStar"
+
+[[lean_lib]]
+name = "Zero"
+
+[[lean_lib]]
+name = "TripleAPI"
+
+[[lean_lib]]
+name = "ArrowAPI"
+
+[[lean_lib]]
+name = "TripleMerge"
+
+[[lean_lib]]
+name = "CubicAPI"
+
+[[lean_lib]]
+name = "CycleAPI"
+
+[[lean_lib]]
+name = "OppositeLeaf"
+
+[[lean_lib]]
+name = "OppositeCorner"
+
+[[lean_lib]]
+name = "TripleEdge"
+
+[[lean_lib]]
+name = "TripleFork"
+
+[[lean_lib]]
+name = "ArrowPath"
+
+[[lean_lib]]
+name = "ArrowBudget"
+
+[[lean_lib]]
+name = "ArrowRows"
+
+[[lean_lib]]
+name = "ArrowSeven"
+
+[[lean_lib]]
+name = "Arrows"
+
+[[lean_lib]]
+name = "Triple"
+
+[[lean_lib]]
+name = "CubicHall"
+
+[[lean_lib]]
+name = "ThreeAssign"
+
+[[lean_lib]]
+name = "ThreePieces"
+
+[[lean_lib]]
+name = "CubicLinks"
+
+[[lean_lib]]
+name = "RestoreLinks"
+
+[[lean_lib]]
+name = "CubicCut"
+
+[[lean_lib]]
+name = "CubicDual"
+
+[[lean_lib]]
+name = "DoubleFork"
+
+[[lean_lib]]
+name = "CubicOneTwo"
+
+[[lean_lib]]
+name = "CubicThree"
+
+[[lean_lib]]
+name = "CubicDeletion"
+
+[[lean_lib]]
+name = "OppositeWing"
+
+[[lean_lib]]
+name = "OppositeChoice"
+
+[[lean_lib]]
+name = "Opposite"
+
+[[lean_lib]]
+name = "AtMostCore"
+
+[[lean_lib]]
+name = "AtMostFrame"
+
+[[lean_lib]]
+name = "AtMostInsert"
+
+[[lean_lib]]
+name = "AtMostBridge"
+
+[[lean_lib]]
+name = "AtMostEnds"
+
+[[lean_lib]]
+name = "AtMost"
+
+[[lean_lib]]
+name = "FourGraph"
+
+[[lean_lib]]
+name = "FourModel"
+
+[[lean_lib]]
+name = "FourCycle"
+
+[[lean_lib]]
+name = "FourStar"
+
+[[lean_lib]]
+name = "FourMarks"
+
+[[lean_lib]]
+name = "FourPins"
+
+[[lean_lib]]
+name = "FourCost"
+
+[[lean_lib]]
+name = "FourRows"
+
+[[lean_lib]]
+name = "FourSupport"
+
+[[lean_lib]]
+name = "FourReplace"
+
+[[lean_lib]]
+name = "FourSplit"
+
+[[lean_lib]]
+name = "FourParts"
+
+[[lean_lib]]
+name = "FourPair"
+
+[[lean_lib]]
+name = "CycleBasic"
+
+[[lean_lib]]
+name = "CubicExists"
+
+[[lean_lib]]
+name = "FourCandidate"
+
+[[lean_lib]]
+name = "FourTerminal"
+
+[[lean_lib]]
+name = "FourNo222"
+
+[[lean_lib]]
+name = "CycleArc"
+
+[[lean_lib]]
+name = "CycleGraph"
+
+[[lean_lib]]
+name = "CycleWing"
+
+[[lean_lib]]
+name = "CycleRoom"
+
+[[lean_lib]]
+name = "CycleTerminals"
+
+[[lean_lib]]
+name = "CycleBudget"
+
+[[lean_lib]]
+name = "CycleComponent"
+
+[[lean_lib]]
+name = "CycleParity"
+
+[[lean_lib]]
+name = "CycleLink"
+
+[[lean_lib]]
+name = "CycleJoin"
+
+[[lean_lib]]
+name = "CycleLoss"
+
+[[lean_lib]]
+name = "CycleForced"
+
+[[lean_lib]]
+name = "CycleSquare"
+
+[[lean_lib]]
+name = "CycleSix"
+
+[[lean_lib]]
+name = "CycleClosed"
+
+[[lean_lib]]
+name = "CycleCover"
+
+[[lean_lib]]
+name = "CycleCount"
+
+[[lean_lib]]
+name = "CycleEnd"
+
+[[lean_lib]]
+name = "Arithmetic"
+
+[[lean_lib]]
+name = "ArithmeticPlus"
+
+[[lean_lib]]
+name = "Formal757"
